@@ -1,0 +1,76 @@
+/* Reset cơ bản */
+* {}
+
+body {
+    font-family: sans-serif;
+    font-size: 14px;
+    line-height: 1.35;
+    background-color: #e9ecef;
+    -webkit-user-select: none;
+}
+
+
+.header {
+    background-color: #0081c2;
+    color: white;
+    text-align: center;
+    padding: 0px 0;
+}
+
+.header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+.section-title {
+    color: #0056b3;
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* Kiểu chữ xanh có gạch chân cho phần Triết lý */
+.highlight {
+    color: #0076b3;
+    text-decoration: underline;
+    font-style: italic;
+}
+
+/* Danh sách dịch vụ với icon răng */
+.service-list {
+    list-style: none;
+    padding-left: 5px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.service-list li {
+    margin-bottom: 5px;
+    text-indent: 30px;
+}
+
+.service-list li::before {
+    content: "🦷"; /* Icon răng giống trong ảnh */
+    margin-right: 10px;
+}
+
+.service-list li:hover {
+    color: #0081c2;
+    
+}
+/* Chữ đỏ nghiêng phần lưu ý */
+.alert-text {
+    color: #cc0000;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.footer {
+    background-color: #0081c2;
+    color: white;
+    text-align: center;
+    padding: 0px 0;
+}
+

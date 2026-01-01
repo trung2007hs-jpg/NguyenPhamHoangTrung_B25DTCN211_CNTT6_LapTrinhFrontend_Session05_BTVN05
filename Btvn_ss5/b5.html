@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Ý kiến phản hồi</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .feedback {
+            width: 400px;
+            margin: 40px auto;
+            text-align: center;
+        }
+
+        h2 {
+            color: #1e90ff;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin: 12px 0 5px;
+        }
+
+        input, textarea {
+            width: 50%;
+            padding: 8px;
+            border: 1px solid #1e90ff;
+            font-size: 14px;
+            box-sizing: border-box;
+        }
+
+        textarea {
+            height: 100px;
+            width: 45%;
+
+        }
+
+        button {
+            background-color: #00bfff;  /* mau nut Gui y kien */
+            color: white;
+            border: 2px solid #000;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="feedback">
+        <h2>Ý Kiến Phản Hồi tới Nha Sỹ</h2>
+
+        <form>
+            <label for="name">Họ và tên:</label>
+            <input type="text" id="name" name="name" placeholder="Nhập họ và tên">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Nhập email của bạn">
+
+            <label for="comment">Phản hồi của bạn:</label>
+            <textarea id="comment" name="comment" placeholder="Nhập ý kiến của bạn..."></textarea>
+            <br><br>
+            <button type="submit">Gửi ý kiến</button>
+        </form>
+    </div>
+
+</body>
+</html>

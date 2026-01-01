@@ -1,0 +1,34 @@
+* {}
+
+#heading2-id {
+    color: red;
+}
+.text-yellow {
+    color: yellow;
+}
+.bg-blue {
+    background-color: blue;
+}
+table,
+td {
+    border: 5px dashed rgb(255, 1, 1);
+    border-collapse: collapse;
+    width: 50%;
+    height: 50px;
+}
+[href] {
+    background-color: yellow;
+}
+td:hover {
+    background-color: aqua;
+    font-size: large;
+}
+td:active {
+    font-size: 100px;
+}
+table:nth-child(even) {
+    background-color: yellow;
+}
+#outer-div>p {
+    background-color: pink;
+}
